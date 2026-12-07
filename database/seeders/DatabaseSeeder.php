@@ -1,3 +1,4 @@
+
 <?php
 
 namespace Database\Seeders;
@@ -10,6 +11,7 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             PenjadwalanSeeder::class,
+            PeriodePembelajaranSeeder::class,
         ]);
     }
 }
